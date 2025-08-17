@@ -327,48 +327,48 @@ function App() {
                   <Table size="medium">
                     <TableHead>
                       <TableRow sx={{ background: 'linear-gradient(90deg, #bbdefb 0%, #f8bbd0 100%)' }}>
-                        <TableCell align="center" sx={{ fontWeight: 700, fontSize: 16 }}>Prelim</TableCell>
                         <TableCell align="center" sx={{ fontWeight: 700, fontSize: 16 }}>UT1</TableCell>
                         <TableCell align="center" sx={{ fontWeight: 700, fontSize: 16 }}>UT2</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 700, fontSize: 16 }}>UT3</TableCell>
                         <TableCell align="center" sx={{ fontWeight: 700, fontSize: 16 }}>Insem</TableCell>
                         <TableCell align="center" sx={{ fontWeight: 700, fontSize: 16 }}>Endsem</TableCell>
                       </TableRow>
                     </TableHead>
                     <TableBody>
                       <TableRow>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>45</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>25</TableCell>
                         <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>12</TableCell>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>13</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>29</TableCell>
                         <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>18</TableCell>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>60</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>50</TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>38</TableCell>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>10</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>28</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>20</TableCell>
                         <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>15</TableCell>
                         <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>20</TableCell>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>55</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>67</TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>50</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>30</TableCell>
                         <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>14</TableCell>
                         <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>12</TableCell>
                         <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>19</TableCell>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>62</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>52</TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>42</TableCell>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>13</TableCell>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>14</TableCell>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>17</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>22</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>23</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>24</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>27</TableCell>
                         <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>58</TableCell>
                       </TableRow>
                       <TableRow>
                         <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>47</TableCell>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>11</TableCell>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>13</TableCell>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>20</TableCell>
-                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>61</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>41</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>53</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>60</TableCell>
+                        <TableCell align="center" sx={{ fontWeight: 500, fontSize: 15 }}>68</TableCell>
                       </TableRow>
                     </TableBody>
                   </Table>
